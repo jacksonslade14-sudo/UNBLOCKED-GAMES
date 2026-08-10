@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unblocked Arcade — free browser games</title>
+<meta name="description" content="A tiny arcade of free, no-download browser games: Snake, 2048, Pong, Memory, Tic-Tac-Toe. Just click and play.">
+<link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to games</a>
+
+<div class="marquee-strip" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="site-tag">NO LOGIN · NO DOWNLOADS · NO ADS</div>
+  <h1 class="site-title"><span class="bracket">[</span> UNBLOCKED ARCADE <span class="bracket">]</span></h1>
+  <p class="site-tag">five cabinets, zero quarters. pick one and play.</p>
+</header>
+
+<main id="main">
+
+  <section id="player" class="player-section" hidden>
+    <div class="player-bar">
+      <h2 id="playerTitle">Game</h2>
+      <button class="btn" id="closePlayer">← BACK TO CABINETS</button>
+    </div>
+    <div class="player-frame-wrap">
+      <iframe id="playerFrame" title="Game player" src="about:blank"></iframe>
+    </div>
+  </section>
+
+  <section id="gridSection">
+    <p class="section-label">// SELECT A CABINET</p>
+    <div class="cabinet-grid" id="cabinetGrid">
+      <p style="color:var(--text-dim)">Loading cabinets…</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>Built with HTML, CSS &amp; JS. No accounts, no tracking, no quarters required.</p>
+  <p>© <span data-year></span> Unblocked Arcade</p>
+</footer>
+
+<script src="scripts/main.js"></script>
+</body>
+</html>
